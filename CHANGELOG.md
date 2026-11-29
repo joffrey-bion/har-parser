@@ -1,5 +1,15 @@
 # Change Log
 
+## [3.9.0](https://github.com/joffrey-bion/har-parser/tree/3.9.0) (2026-11-29)
+[View commits](https://github.com/joffrey-bion/har-parser/compare/3.8.0...3.9.0)
+
+**Upgraded dependencies:**
+
+- Bump org.jetbrains.kotlinx:kotlinx\-io\-bytestring from 0.7.0 to 0.8.0 [\#121](https://github.com/joffrey-bion/har-parser/pull/121) ([@dependabot[bot]](https://github.com/apps/dependabot))
+- Bump org.jetbrains.kotlinx:kotlinx\-serialization\-json from 1.8.1 to 1.9.0 [\#122](https://github.com/joffrey-bion/har-parser/pull/122) ([@dependabot[bot]](https://github.com/apps/dependabot))
+- Bump org.jetbrains.kotlinx:kotlinx\-datetime from 0.6.2 to 0.7.1 [\#124](https://github.com/joffrey-bion/har-parser/pull/124) ([@dependabot[bot]](https://github.com/apps/dependabot))
+- Bump kotlin from 2.1.21 to 2.2.0 [\#119](https://github.com/joffrey-bion/har-parser/pull/119) ([@dependabot[bot]](https://github.com/apps/dependabot))
+
 ## [3.8.0](https://github.com/joffrey-bion/har-parser/tree/3.8.0) (2025-05-27)
 [View commits](https://github.com/joffrey-bion/har-parser/compare/3.7.0...3.8.0)
 
